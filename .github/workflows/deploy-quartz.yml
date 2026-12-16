@@ -21,12 +21,12 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: npm
@@ -36,11 +36,11 @@ jobs:
         working-directory: _quartz
         run: npm ci
 
-      - name: Install Quartz plugins
+      - name: Install Quartz plugins from lockfile
         working-directory: _quartz
         env:
           NODE_OPTIONS: --max-old-space-size=8192
-        run: node quartz/bootstrap-cli.mjs plugin install --from-config
+        run: node quartz/bootstrap-cli.mjs plugin install
 
       - name: Build and validate multilingual Quartz site
         env:

@@ -17,9 +17,9 @@ configuration:
     typography:
       header: Alegreya SC
       body:
-        name: Segoe UI
+        name: Inter
         source: local
-        fallbacks: 'Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji"'
+        fallbacks: '"Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji"'
       code: IBM Plex Mono
     colors:
       lightMode:

@@ -7,4 +7,6 @@ Sources (downloaded 2026-10-16):
 - <https://github.com/google/fonts/tree/main/ofl/alegreyasc>
 - <https://github.com/google/fonts/tree/main/ofl/ibmplexmono>
 
-Both families use the SIL Open Font License; the original license files are included alongside the fonts. The site serves these files locally and needs no Google Fonts request during builds or browsing.
+Inter Variable uses the upright and italic WOFF2 files from [the Inter 4.1 release](https://github.com/rsms/inter/releases/tag/v4.1), with Latin and Cyrillic coverage.
+
+All three families use the SIL Open Font License. The site serves the font files and their licenses locally.
